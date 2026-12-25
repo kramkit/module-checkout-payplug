@@ -2,6 +2,14 @@
 
 This optional adapter connects KramKit Checkout 0.6.2 or a later 0.6 release to the redirect payment page of [Payplug for Magento 2](https://support.payplug.com/hc/en-gb/articles/360030868451-Payplug-is-now-available-on-Magento-2). Magento creates the order and passes control to the Payplug payment controller. Payplug manages authentication, payment, the return and notifications.
 
+## Install with Composer
+
+This release candidate is for staging and provider sandbox testing. From your staging Magento project root, install the exact candidate with Composer.
+
+```sh
+composer require 'kramkit/module-checkout-payplug:0.1.0-rc.1'
+```
+
 ## Store setup
 
 1. Install `payplug/payplug-magento2:~4.9.0` and enable `Payplug_Payments`. Configure the merchant connection in Payplug and choose the redirect payment page.
